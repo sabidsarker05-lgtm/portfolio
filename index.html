@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>S M. Salman Malonchi | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <span class="logo">S M. Salman</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-avatar">SM</div>
+    <h1>S M. Salman Malonchi</h1>
+    <p class="tagline">B.Sc. in Software Engineering &nbsp;|&nbsp; Aspiring Web Developer &nbsp;|&nbsp; Problem Solver</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn btn-primary">Get In Touch</a>
+      <a href="#projects" class="btn btn-outline">View Projects</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <div class="about-avatar">SM</div>
+      <div class="about-text">
+        <p>
+          I am a Software Engineering student who enjoys building things for the web.
+          I have learned HTML, CSS, and JavaScript, and I am currently practising by
+          creating small, useful projects to sharpen my skills.
+        </p>
+        <p>
+          My interests include front-end development, problem solving, and exploring
+          new technologies. I like turning ideas into clean, working webpages and I am
+          always looking for opportunities to learn something new.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section section-alt">
+    <h2 class="section-title">Skills</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>HTML</h3>
+        <p>Semantic elements, forms, links, images, lists, and tables.</p>
+      </div>
+      <div class="card">
+        <h3>CSS</h3>
+        <p>Box model, spacing, borders, Flexbox, hover effects, and responsive design.</p>
+      </div>
+      <div class="card">
+        <h3>JavaScript</h3>
+        <p>Variables, functions, events, form handling, and DOM manipulation.</p>
+      </div>
+      <div class="card">
+        <h3>Git &amp; GitHub</h3>
+        <p>Version control basics, repositories, commits, and collaboration.</p>
+      </div>
+      <div class="card">
+        <h3>Problem Solving</h3>
+        <p>Breaking down problems and writing clean, logical solutions.</p>
+      </div>
+      <div class="card">
+        <h3>Teamwork</h3>
+        <p>Collaborating on academic and personal software engineering projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A responsive personal website built with HTML, CSS, and JavaScript, featuring a working contact form.</p>
+        <a href="#" class="card-link">GitHub Repository</a>
+      </div>
+      <div class="card">
+        <h3>To-Do List App</h3>
+        <p>A small JavaScript project that adds, completes, and removes tasks from a webpage using DOM manipulation.</p>
+        <a href="#" class="card-link">GitHub Repository</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements" class="section section-alt">
+    <h2 class="section-title">Achievements</h2>
+    <ul class="achievement-list">
+      <li>Consistently maintained a strong academic record throughout the semester.</li>
+      <li>Actively participated in university programming and coding activities.</li>
+      <li>Completed hands-on projects applying HTML, CSS, and JavaScript concepts.</li>
+      <li>Continuously learning new tools and technologies in web development.</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <p>Feel free to reach out using the form. I'll get back to you as soon as possible.</p>
+        <p class="contact-email">📧 malonchi242-35-458@diu.edu.bd</p>
+      </div>
+
+      <form id="contact-form" action="https://formsubmit.co/ajax/malonchi242-35-458@diu.edu.bd" method="POST">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+        <p id="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 S M. Salman Malonchi. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
